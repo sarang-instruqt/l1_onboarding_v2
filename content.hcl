@@ -10,7 +10,7 @@ resource "page" "welcome-to-l1-support" {
   file  = "instructions/__default/welcome-to-l1-support.md"
 
   activities = {
-    welcome_check = resource.quiz.welcome_check
+    "welcome_check" = resource.quiz.welcome_check
   }
 }
 
@@ -19,7 +19,7 @@ resource "page" "account--tools-access" {
   file  = "instructions/__default/account--tools-access.md"
 
   activities = {
-    tools_check = resource.quiz.tools_check
+    "tools_check" = resource.quiz.tools_check
   }
 }
 
@@ -28,7 +28,7 @@ resource "page" "product-knowledge" {
   file  = "instructions/__default/product-knowledge.md"
 
   activities = {
-    product_check = resource.quiz.product_check
+    "product_check" = resource.quiz.product_check
   }
 }
 
@@ -37,7 +37,7 @@ resource "page" "support-processes--procedures" {
   file  = "instructions/__default/support-processes--procedures.md"
 
   activities = {
-    support_check = resource.quiz.support_check
+    "support_check" = resource.quiz.support_check
   }
 }
 
@@ -46,7 +46,7 @@ resource "page" "ticket-handling" {
   file  = "instructions/__default/ticket-handling.md"
 
   activities = {
-    ticket_check = resource.quiz.ticket_check
+    "ticket_check" = resource.quiz.ticket_check
   }
 }
 
@@ -55,7 +55,7 @@ resource "page" "performance-expectations" {
   file  = "instructions/__default/performance-expectations.md"
 
   activities = {
-    performance_check = resource.quiz.performance_check
+    "performance_check" = resource.quiz.performance_check
   }
 }
 
@@ -64,7 +64,7 @@ resource "page" "advanced-training" {
   file  = "instructions/__default/advanced-training.md"
 
   activities = {
-    monitoring_check = resource.quiz.monitoring_check
+    "monitoring_check" = resource.quiz.monitoring_check
   }
 }
 
@@ -78,7 +78,7 @@ resource "page" "customer-communication" {
   file  = "instructions/__default/customer-communication.md"
 
   activities = {
-    communication_check = resource.quiz.communication_check
+    "communication_check" = resource.quiz.communication_check
   }
 }
 
@@ -87,6 +87,6 @@ resource "page" "final-assessment" {
   file  = "instructions/__default/final-assessment.md"
 
   activities = {
-    final_assessment = resource.quiz.final_assessment
+    "final_assessment" = resource.quiz.final_assessment
   }
 }
