@@ -8,7 +8,7 @@
 # =============================================================================
 
 resource "external_website" "linear" {
-  url                = "https://linear.app/"
+  url                = "https://linear.app/instruqt/agent"
   open_in_new_window = true
 }
 

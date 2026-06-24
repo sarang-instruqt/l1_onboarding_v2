@@ -38,6 +38,23 @@ resource "layout" "tools_access" {
   }
 }
 
+# Product Knowledge layout: instructions + only the Instruqt tab
+# (the Product Knowledge activity is about exploring/creating a track).
+resource "layout" "product_track" {
+  column {
+    width = "60"
+    instructions {
+      title = "Instructions"
+    }
+  }
+  column {
+    width = "40"
+    tab "instruqt" {
+      target = resource.external_website.instruqt_play
+    }
+  }
+}
+
 # Monitoring layout for the Monitoring & Troubleshooting "Try It Yourself".
 resource "layout" "monitoring" {
   column {

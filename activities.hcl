@@ -16,7 +16,6 @@ resource "quiz" "welcome_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "welcome_goal" {
@@ -64,7 +63,6 @@ resource "quiz" "tools_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "tools_ticketing" {
@@ -96,7 +94,6 @@ resource "quiz" "product_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "product_track" {
@@ -140,7 +137,6 @@ resource "quiz" "support_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "support_severity" {
@@ -185,7 +181,6 @@ resource "quiz" "ticket_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "ticket_priority" {
@@ -228,7 +223,6 @@ resource "quiz" "performance_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "perf_sla" {
@@ -254,7 +248,6 @@ resource "quiz" "monitoring_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "mon_grafana" {
@@ -300,7 +293,6 @@ resource "quiz" "communication_check" {
   ]
   show_hints   = true
   show_answers = true
-  attempts     = -1
 }
 
 resource "single_choice_question" "comm_ack" {

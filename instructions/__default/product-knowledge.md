@@ -143,14 +143,16 @@ A strong understanding of the product improves troubleshooting efficiency and cu
 
 ## 🚀 Try It Yourself
 
-Using the **Instruqt** tab on the right, open a sample track and identify:
+Using the **Instruqt** tab on the right, get hands-on by building a simple track of your own:
 
-- The **track name**
-- The **number of challenges** it contains
-- The **sandbox type** (if any) — e.g. Linux container, Kubernetes, cloud, or none
+1. **Create a simple track** and add a **sandbox** to it.
+2. **Add 2–3 challenges** to the track, and add a **tab** within the track.
+3. **Create an invite** for the track so it can be shared.
+
+As you build, notice how the **track**, its **challenges**, the **sandbox**, and the **tabs** fit together — this is the same structure customers work with.
 
 > [!TIP]
-> Exploring a real track from the learner's perspective makes it much easier to understand the issues customers report.
+> Building a track yourself is the fastest way to understand the issues customers report, because you see exactly where each piece lives.
 
 ---
 
